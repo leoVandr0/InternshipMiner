@@ -1,0 +1,232 @@
+InternshipMiner/
+│
+├── 📄 README.md                    # Main project documentation
+├── 📄 QUICKSTART.md                # 5-minute setup guide
+├── 📄 PROJECT_SUMMARY.md           # Technical overview
+├── 📄 COMPLETION_REPORT.md         # Delivery verification
+├── 📄 CHECKLIST.md                 # Setup verification steps
+├── 📄 STRUCTURE.txt                # This file - project structure
+│
+├── 🐳 docker-compose.yml           # Docker orchestration (7 services)
+├── 🔧 .env.example                 # Environment template
+├── 🚫 .gitignore                   # Git ignore rules
+│
+├── 🚀 start.sh                     # Linux/Mac startup script
+├── 🚀 start.bat                    # Windows startup script
+│
+├── 📁 backend/                     # FastAPI Backend
+│   ├── 🐳 Dockerfile
+│   ├── 📦 requirements.txt         # Python dependencies
+│   │
+│   ├── 📁 app/
+│   │   ├── 📄 __init__.py
+│   │   ├── 🔧 config.py            # Settings and environment
+│   │   ├── 🚀 main.py              # FastAPI application entry
+│   │   ├── 📄 celery_app.py        # Celery configuration
+│   │   ├── 📄 tasks.py             # Celery scraping tasks
+│   │   │
+│   │   ├── 📁 api/
+│   │   │   ├── 📄 __init__.py
+│   │   │   ├── 📄 internships.py   # Internship endpoints (CRUD, stats)
+│   │   │   └── 📄 scraper.py       # Scraper control endpoints
+│   │   │
+│   │   ├── 📁 db/
+│   │   │   ├── 📄 __init__.py
+│   │   │   ├── 🗄️ postgres.py      # PostgreSQL connection & ORM
+│   │   │   └── 🗄️ mongo.py         # MongoDB connection
+│   │   │
+│   │   └── 📁 models/
+│   │       ├── 📄 __init__.py
+│   │       └── 📊 internship.py    # Internship SQLAlchemy model
+│   │
+│   └── 📁 tests/
+│       ├── 📄 __init__.py
+│       ├── 🧪 test_scraper.py      # Scraper unit tests
+│       └── 🧪 test_nlp.py          # NLP unit tests
+│
+├── 📁 scraper/                     # Web Scraping Modules
+│   ├── 📄 __init__.py
+│   ├── 🐦 twitter.py               # Twitter scraper (snscrape)
+│   ├── 💼 internshala.py           # Internshala job board scraper
+│   ├── 💼 linkedin_fallback.py     # LinkedIn fallback scraper
+│   ├── 🏫 university_page.py       # University career page scraper
+│   └── 🔧 utils.py                 # Shared utilities (robots.txt, rate limiting, retries)
+│
+├── 📁 nlp/                         # NLP Pipeline
+│   ├── 📄 __init__.py
+│   ├── 🧠 processor.py             # Skills extraction processor
+│   ├── 📋 skills_list.txt          # 100+ technical skills database
+│   └── 📓 dev.ipynb                # Jupyter notebook for NLP development
+│
+├── 📁 frontend/                    # React Dashboard
+│   ├── 🐳 Dockerfile
+│   ├── 📦 package.json             # Node dependencies
+│   ├── 🔧 vite.config.js           # Vite configuration
+│   ├── 📄 index.html               # HTML entry point
+│   │
+│   └── 📁 src/
+│       ├── 🚀 main.jsx             # React entry point
+│       ├── 🎨 index.css            # Global styles
+│       ├── 📄 App.jsx              # App root component
+│       ├── 🎨 App.css              # App styles
+│       │
+│       ├── 📁 components/
+│       │   ├── 📇 ListingCard.jsx  # Internship listing card
+│       │   ├── 🎨 ListingCard.css
+│       │   ├── 📊 StatsCharts.jsx  # Recharts visualizations
+│       │   └── 🎨 StatsCharts.css
+│       │
+│       ├── 📁 pages/
+│       │   ├── 📄 Dashboard.jsx    # Main dashboard page
+│       │   └── 🎨 Dashboard.css
+│       │
+│       └── 📁 services/
+│           └── 🔌 api.js           # API client (axios)
+│
+├── 📁 data/
+│   └── 📊 sample_posts.json        # Sample internship data (4 posts)
+│
+└── 📁 docs/                        # Documentation
+    ├── 📖 SETUP.md                 # Detailed setup guide
+    ├── 📖 API.md                   # Complete API reference
+    └── 📖 scraping_ethics.md       # Ethics and compliance guide
+
+
+════════════════════════════════════════════════════════════════════════
+
+KEY FILES BY PURPOSE:
+
+🚀 GETTING STARTED:
+   - QUICKSTART.md          → 5-minute setup
+   - start.sh / start.bat   → One-click startup
+   - CHECKLIST.md           → Verification steps
+
+📖 DOCUMENTATION:
+   - README.md              → Project overview
+   - PROJECT_SUMMARY.md     → Technical details
+   - COMPLETION_REPORT.md   → Delivery verification
+   - docs/SETUP.md          → Detailed setup
+   - docs/API.md            → API reference
+   - docs/scraping_ethics.md → Compliance guide
+
+🐳 DEPLOYMENT:
+   - docker-compose.yml     → Orchestration (all services)
+   - .env.example           → Configuration template
+   - backend/Dockerfile     → Backend container
+   - frontend/Dockerfile    → Frontend container
+
+🔌 API:
+   - backend/app/main.py             → FastAPI app
+   - backend/app/api/internships.py  → Data endpoints
+   - backend/app/api/scraper.py      → Scraper control
+
+🕷️ SCRAPING:
+   - scraper/twitter.py           → Twitter scraper
+   - scraper/internshala.py       → Internshala scraper
+   - scraper/linkedin_fallback.py → LinkedIn scraper
+   - scraper/university_page.py   → University scraper
+   - scraper/utils.py             → Utilities
+
+🧠 NLP:
+   - nlp/processor.py      → Skills extraction engine
+   - nlp/skills_list.txt   → Skills database
+   - nlp/dev.ipynb         → Development notebook
+
+🎨 FRONTEND:
+   - frontend/src/App.jsx              → App root
+   - frontend/src/pages/Dashboard.jsx  → Main view
+   - frontend/src/components/          → UI components
+   - frontend/src/services/api.js      → Backend client
+
+🗄️ DATABASE:
+   - backend/app/db/postgres.py    → PostgreSQL (normalized)
+   - backend/app/db/mongo.py       → MongoDB (raw)
+   - backend/app/models/internship.py → ORM model
+
+⚙️ BACKGROUND TASKS:
+   - backend/app/celery_app.py → Celery config + schedules
+   - backend/app/tasks.py      → Scraping tasks
+
+🧪 TESTING:
+   - backend/tests/test_scraper.py → Scraper tests
+   - backend/tests/test_nlp.py     → NLP tests
+
+════════════════════════════════════════════════════════════════════════
+
+DOCKER SERVICES (7 total):
+
+1. postgres          → PostgreSQL 15 (normalized internships)
+2. mongo             → MongoDB 7 (raw scraped data)
+3. redis             → Redis 7 (message broker, cache)
+4. backend           → FastAPI app (port 8000)
+5. celery_worker     → Background scraping processor
+6. celery_beat       → Task scheduler
+7. frontend          → React dev server (port 5173)
+
+════════════════════════════════════════════════════════════════════════
+
+ENTRY POINTS:
+
+🌐 Web Access:
+   http://localhost:5173       → Frontend Dashboard
+   http://localhost:8000       → Backend API
+   http://localhost:8000/docs  → Interactive API Docs
+
+🔨 Development:
+   docker-compose up --build   → Start all services
+   docker-compose logs -f      → View logs
+   docker-compose exec backend pytest tests/ -v → Run tests
+
+🎯 Trigger Scraping:
+   curl -X POST http://localhost:8000/api/v1/scraper/trigger/all
+   OR click buttons in dashboard
+
+════════════════════════════════════════════════════════════════════════
+
+CUSTOMIZATION POINTS:
+
+📝 Add Skills:
+   → Edit nlp/skills_list.txt
+
+⏰ Change Schedules:
+   → Edit backend/app/celery_app.py
+
+🔍 Modify Search Queries:
+   → Edit .env file (TWITTER_SEARCH_QUERY, etc.)
+
+🌐 Add Data Sources:
+   → Create new file in scraper/
+   → Add task in backend/app/tasks.py
+
+🎨 Customize UI:
+   → Edit files in frontend/src/
+
+════════════════════════════════════════════════════════════════════════
+
+FILE COUNT BY TYPE:
+
+Python files:     18
+JavaScript files: 10
+Config files:     8
+Documentation:    10
+Tests:           2
+Docker files:    3
+Styles:          5
+Data:            2
+Scripts:         2
+──────────────────
+TOTAL:           60+
+
+════════════════════════════════════════════════════════════════════════
+
+NEXT STEPS:
+
+1. Read QUICKSTART.md
+2. Run: cp .env.example .env
+3. Run: docker-compose up --build
+4. Wait 5-10 minutes
+5. Open: http://localhost:5173
+6. Click "All Sources" to trigger scraping
+7. Explore the dashboard!
+
+════════════════════════════════════════════════════════════════════════

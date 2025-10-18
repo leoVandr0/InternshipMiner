@@ -1,0 +1,158 @@
+.listing-card {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.listing-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #fff;
+  flex: 1;
+}
+
+.source-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.source-badge.twitter {
+  background: #1da1f2;
+  color: white;
+}
+
+.source-badge.internshala {
+  background: #00a5ec;
+  color: white;
+}
+
+.source-badge.linkedin {
+  background: #0077b5;
+  color: white;
+}
+
+.source-badge.university {
+  background: #6b4c9a;
+  color: white;
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.meta-item strong {
+  color: #ddd;
+  margin-right: 0.25rem;
+}
+
+.card-text {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.card-skills {
+  margin-bottom: 1rem;
+}
+
+.card-skills strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #ddd;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  background: #3a3a3a;
+  color: #646cff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  border: 1px solid #4a4a4a;
+}
+
+.skill-tag.more {
+  color: #aaa;
+}
+
+.card-footer {
+  padding-top: 1rem;
+  border-top: 1px solid #444;
+}
+
+.view-link {
+  color: #646cff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.view-link:hover {
+  color: #8890ff;
+  text-decoration: underline;
+}
+
+@media (prefers-color-scheme: light) {
+  .listing-card {
+    background: white;
+    border-color: #ddd;
+  }
+
+  .listing-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-header h3 {
+    color: #213547;
+  }
+
+  .card-text {
+    color: #444;
+  }
+
+  .meta-item {
+    color: #666;
+  }
+
+  .meta-item strong {
+    color: #333;
+  }
+
+  .skill-tag {
+    background: #f0f0f0;
+    border-color: #ddd;
+  }
+
+  .card-footer {
+    border-top-color: #ddd;
+  }
+}

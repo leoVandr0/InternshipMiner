@@ -1,0 +1,121 @@
+# Common CS/IT skills for extraction
+# Programming Languages
+python
+java
+javascript
+typescript
+c++
+c#
+ruby
+php
+swift
+kotlin
+go
+rust
+scala
+r
+matlab
+sql
+
+# Web Development
+html
+css
+react
+angular
+vue
+vue.js
+node.js
+express
+django
+flask
+fastapi
+spring
+asp.net
+laravel
+rails
+
+# Mobile Development
+android
+ios
+react native
+flutter
+xamarin
+swift
+kotlin
+
+# Databases
+mysql
+postgresql
+mongodb
+redis
+cassandra
+elasticsearch
+oracle
+sql server
+dynamodb
+firestore
+
+# Cloud & DevOps
+aws
+azure
+gcp
+docker
+kubernetes
+jenkins
+gitlab
+github actions
+terraform
+ansible
+ci/cd
+devops
+
+# Data Science & ML
+machine learning
+deep learning
+tensorflow
+pytorch
+keras
+scikit-learn
+pandas
+numpy
+matplotlib
+jupyter
+data analysis
+data science
+nlp
+computer vision
+opencv
+
+# Tools & Frameworks
+git
+linux
+unix
+bash
+powershell
+vim
+vscode
+intellij
+eclipse
+jira
+confluence
+slack
+
+# Other Technical Skills
+api
+rest
+graphql
+microservices
+agile
+scrum
+tdd
+oop
+functional programming
+algorithms
+data structures
+system design
+networking
+security
+encryption
+authentication
+oauth
+jwt

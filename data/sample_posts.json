@@ -1,0 +1,68 @@
+[
+  {
+    "source": "twitter",
+    "source_id": "1234567890",
+    "title": null,
+    "company": "TechZW",
+    "text": "We're hiring! Software Engineering Intern needed in Harare. Must know Python, React, PostgreSQL. DM for details. #InternshipZimbabwe",
+    "location": "Harare, Zimbabwe",
+    "posted_at": "2025-10-15T10:30:00Z",
+    "skills": [],
+    "url": "https://twitter.com/techzw/status/1234567890",
+    "raw": {
+      "tweet_id": "1234567890",
+      "user": "techzw",
+      "likes": 45,
+      "retweets": 12
+    }
+  },
+  {
+    "source": "internshala",
+    "source_id": "int_9876543",
+    "title": "Data Science Intern",
+    "company": "DataCorp Zimbabwe",
+    "text": "Looking for a data science intern with Python, pandas, scikit-learn experience. 3-month paid internship in Bulawayo.",
+    "location": "Bulawayo, Zimbabwe",
+    "posted_at": "2025-10-14T08:00:00Z",
+    "skills": [],
+    "url": "https://internshala.com/internships/detail/int_9876543",
+    "raw": {
+      "stipend": "USD 200/month",
+      "duration": "3 months",
+      "apply_by": "2025-11-01"
+    }
+  },
+  {
+    "source": "university",
+    "source_id": "uz_career_042",
+    "title": "Web Development Intern",
+    "company": "University of Zimbabwe IT Department",
+    "text": "UZ IT Department seeks web development intern. Requirements: HTML, CSS, JavaScript, Git. Part-time, academic credit available.",
+    "location": "Harare, Zimbabwe",
+    "posted_at": "2025-10-10T14:00:00Z",
+    "skills": [],
+    "url": "https://www.uz.ac.zw/careers/042",
+    "raw": {
+      "department": "Information Technology",
+      "type": "part-time"
+    }
+  },
+  {
+    "source": "linkedin",
+    "source_id": "li_post_555",
+    "title": "Mobile App Development Intern",
+    "company": "Innovate Africa",
+    "text": "Exciting opportunity for mobile development intern! We need someone with React Native, TypeScript, and REST API experience. Remote OK for Zimbabwe-based candidates.",
+    "location": "Remote (Zimbabwe)",
+    "posted_at": "2025-10-12T16:45:00Z",
+    "skills": [],
+    "url": "https://linkedin.com/posts/innovateafrica_555",
+    "raw": {
+      "post_type": "job",
+      "engagement": {
+        "likes": 89,
+        "comments": 23
+      }
+    }
+  }
+]
